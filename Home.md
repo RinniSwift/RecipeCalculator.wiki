@@ -21,7 +21,8 @@ page two: main pages you can scroll between ("produce" page and "recipes" page)
 
 - navigation bar: 'produce'
 - table view cell for your produce/ ingredients from the grocery store
-- page three: after tapping on a table view cell
+
+page three: after tapping on a table view cell
 <br>   -    navigation bar (recipe name)</br>
 <br>   -    UITextField (recipe name)</br>
 <br>   -    label above table view cell('ingredients')</br>
