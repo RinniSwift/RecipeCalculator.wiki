@@ -22,14 +22,14 @@ page two: main pages you can scroll between ("produce" page and "recipes" page)
 - navigation bar: 'produce'
 - table view cell for your produce/ ingredients from the grocery store
 - page three: after tapping on a table view cell
--    navigation bar (recipe name)
--    UITextField (recipe name)
--    label above table view cell
--    table view cell
--    drop down bar
--    UITextfield 
--       UIButton: calculate button 
--       UITextFeild
+<br>   -    navigation bar (recipe name)</br>
+<br>   -    UITextField (recipe name)</br>
+<br>   -    label above table view cell</br>
+<br>   -    table view cell</br>
+<br>   -    drop down bar</br>
+<br>   -    UITextfield</br>
+<br>   -       UIButton: calculate button</br>
+<br>   -       UITextFeild</br>
 
 
 ## Views
