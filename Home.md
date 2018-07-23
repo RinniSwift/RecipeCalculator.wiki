@@ -10,7 +10,7 @@ A user opens the app, creates a new recipe which will store all the ingredients 
 # Technical
 ## Models
 page one:
--- image logo: UIImage
+<-- image logo: UIImage>
 -- UITextView: with the button inside 
 -- button to next page: UIButton
 
