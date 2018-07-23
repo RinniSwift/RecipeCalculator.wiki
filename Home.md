@@ -36,13 +36,13 @@ page three: after tapping on a table view cell
 
 
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+sketches in notebook
 ​
 ## Controllers
 [What controllers will we need? What will they do?]
 ​
 ## Other
--
+--
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
