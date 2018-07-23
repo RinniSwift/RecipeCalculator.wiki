@@ -2,10 +2,10 @@
 Recipe Calculator is an app where users can calculate exactly how much their recipe costs
 ​
 ## Audience
-This app is for people who enjoy cooking and would like to know how much each recipe costs.
+This app is for users who enjoy cooking and would like to know how much each recipe costs.
 ​
 ## Experience
-A user opens the app, creates a new recipe which will store all the ingredients in it along with the amount and click a button to calculate the price.
+A user opens the app, stores information about their ingredient prices from their grocery stores, and create a recipe listing all ingredients and amounts. Once that's done, they can hit the calculate button and users will know how much the recipe costs
 ​
 # Technical
 ## Models
