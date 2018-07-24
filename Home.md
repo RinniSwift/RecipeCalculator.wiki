@@ -52,6 +52,7 @@ page three: after tapping on a table view cell
 
 ## Views
 ![](https://user-images.githubusercontent.com/41022840/43167453-8908e548-8f4e-11e8-8c6e-7027351e722f.jpg)
+![](https://user-images.githubusercontent.com/41022840/43167765-b1cab83e-8f4f-11e8-9f43-3469852c2714.jpg)
 ​
 ## Controllers
 - Produce controller
