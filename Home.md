@@ -9,6 +9,21 @@ A user opens the app, stores information about their ingredient prices from thei
 ​
 # Technical
 ## Models
+
+- Produce:
+name: String
+amount: Double
+units: Unit(Enum)
+
+- enum Unit:
+case imperial
+case metric
+
+- Recipe:
+name: String
+ingredients: [produce]
+price: Double
+
 page one:
 - image logo: UIImage
 - UITextView: with the button inside 
@@ -39,7 +54,9 @@ page three: after tapping on a table view cell
 sketches in notebook
 ​
 ## Controllers
-[What controllers will we need? What will they do?]
+- Produce controller
+- Recipe's controller
+- specific recipe's controller
 ​
 ## Other
 --
@@ -47,9 +64,6 @@ sketches in notebook
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- create a logo (cooking pots and pans)
-- create the first page which will transition into the next two main pages from tapping a button
-- make sure that once the main page(s) opens, the first page no longer appears after you have refreshed the app
 - create scrollable pages [main page which scrolls through two pages]
 - create the highlighted circles at the bottom of the page telling which page we are currently on
 
@@ -71,6 +85,9 @@ make sure the drop down text can be "x'd" out and never show again, create table
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
+- create a logo (cooking pots and pans)
+- create the first page which will transition into the next two main pages from tapping a button
+- make sure that once the main page(s) opens, the first page no longer appears after you have refreshed the app
 - color balance used within the app
 - rounded buttons
 - strong colors and faded colors for importancy
