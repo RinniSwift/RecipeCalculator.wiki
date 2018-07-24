@@ -11,18 +11,18 @@ A user opens the app, stores information about their ingredient prices from thei
 ## Models
 
 - Produce:
-name: String
-amount: Double
-units: Unit(Enum)
+<br>name: String</br>
+<br>amount: Double</br>
+<br>units: Unit(Enum)</br>
 
 - enum Unit:
-case imperial
-case metric
+<br>case imperial</br>
+<br>case metric</br>
 
 - Recipe:
-name: String
-ingredients: [produce]
-price: Double
+<br>name: String</br>
+<br>ingredients: [produce]</br>
+<br>price: Double</br>
 
 page one:
 - image logo: UIImage
