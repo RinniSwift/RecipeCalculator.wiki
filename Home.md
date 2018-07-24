@@ -51,7 +51,7 @@ page three: after tapping on a table view cell
 
 
 ## Views
-sketches in notebook
+![](https://user-images.githubusercontent.com/41022840/43167453-8908e548-8f4e-11e8-8c6e-7027351e722f.jpg)
 ​
 ## Controllers
 - Produce controller
